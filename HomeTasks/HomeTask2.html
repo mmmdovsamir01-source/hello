@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="HomeTask2.css">
+    <style>
+        p {
+            color: rgb(4, 11, 143);
+        }
+        .card{
+border:5px solid green;
+border-radius: 5px;
+margin: 20px;
+        }
+        #Card{
+            border: 5px solid rgb(255, 94, 0);
+        }
+        span{
+            color: rgb(88, 215, 186);
+            background-color: red;
+            /* important; externalda istf etdim */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CSS - HomeTask
+3 məhsul kartı yarat. Hər kartda:
+h2  p  span  button
+ məhsul şəkili,
+ məhsul adı,
+ məhsul qiyməti, 
+ button olsun.
+   CSS-də: 
+   bir element üçün ->tag selector, təkrarlanan stillər üçün -> class, yalnız bir xüsusi element üçün -> id, bir element üçün -> inline CSS, 
+   ümumi CSS faylı üçün -> external CSS istifadə edin. -->
+
+    <h1>Məhsullar</h1>
+    <hr>
+    <section>
+        <article class="card" id="Card">
+            <img src="https://strgimgr.b-cdn.net/img/product/280/7cc55023-6027-45a2-8617-2b201adf4b3f.jpeg?width=280&height=280&quality=70"
+                alt="phone" width="300" height="300">
+            <h2>Smartfon Xiaomi Redmi Note 15 8GB/256GB Black</h2>
+            <span>Xiaomi Redmi Note 15 smartfonu eleqant qara rəngdə hazırlanmışdır və rahat iş və əyləncə üçün böyük 6,77
+                düyümlük ekranı və güclü prosessoru ilə təchiz olunmuşdur. Cihaz iki Nano-SIM kartını dəstəkləyir və 8
+                GB operativ yaddaşa və 256 GB daxili yaddaşa malikdir, bu da yüksək sürət və məlumatların saxlanması
+                üçün kifayət qədər həcmdir. 2G, 3G və LTE şəbəkələrinin dəstəyi keyfiyyətli əlaqəni təmin edir, NFC-nin
+                mövcudluğu isə təmassız ödəmələri asanlaşdırır.</span>
+            <p class="phone">Qiyməti: <mark>529.99m</mark></p>
+            <button
+                style="background-color: rgb(188, 148, 226);color: rgb(156, 9, 9); width: 100px; border-radius: 50px; ">Sifariş
+                et</button>
+        </article>
+        <article class="card">
+            <img src="https://strgimgr.b-cdn.net/sized/280/206943-1e26e253ca5dcde7859b71eb270919c2.jpg?quality=80"
+                alt="headphone" width="300" height="400">
+            <h2>Simsiz qulaqlıq Musician P9 Silver
+            </h2>
+            <span>Musician P9 Silver naqilsiz qulaqcıqları funksionallıq və dəbli dizaynı birləşdirir. Model boz rəngdə
+                yerinə yetirilib və rahat bağ başına malikdir, rahat taxış təmin edir. Bluetooth interfeysi qulaqcıqları
+                sevdiyiniz cihazlara 10 metrədək məsafədə qoşmağa imkan verir, bu da kabelsiz hərəkət azadlığı təklif
+                edir. Üstübağlı qulaqcıqlar iki dinamikli klassik quruluşa malikdir, 102 dB həssaslıqla təmiz və ətraflı
+                səslənmə təmin edir. </span>
+            <p>Qiyməti: <mark>39.99m</mark></p>
+            <button>Sifariş et</button>
+        </article>
+        <article class="card">
+            <img src="https://strgimgr.b-cdn.net/sized/280/922762-a1280dc781b3ebaa8a248574e6b2ead8.jpg?width=280&height=280&quality=70"
+                alt="notebook" width="300" height="300">
+            <h2>Notbuk Asus TUF Gaming A15 FA507NVR-LP040 (90NR0JK5-M00230)</h2>
+            <span>Oyun noutbuku Asus TUF Gaming A15 FA507NVR-LP040 (90NR0JK5-M00230) - bu, 15.6 düym ölçülü ekran, 1920 x
+                1080 piksellik çözünürlük və antititrəş səthi ilə güclü oyun cihazıdır. O, AMD Ryzen 7 7435HS səkkiz
+                nüvəli prosessor, NVIDIA GeForce RTX 4060 qrafik çipi və 8 GB videoyaddaşla təchiz olunub. Noutbukda 16
+                GB DDR5 əməliyyat yaddaşı və 512 GB SSD-dəpolama var. Qurğu klaviatura işıqlandırması, Ethernet və Wi-Fi
+                bağlantısı, eləcə də Bluetooth ilə təmin olunub.</span>
+            <p>Qiyməti: <mark>3,289.97m</mark></p>
+            <button>Sifariş et</button>
+        </article>
+
+    </section>
+
+</body>
+
+</html>

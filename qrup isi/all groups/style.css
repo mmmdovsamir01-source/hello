@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container {
+    max-width: 1440px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.alldiv {
+    margin: 64px 0 ;
+
+}
+
+.alldiv__h2 {
+    max-width: 1282px;
+    width: 90%;
+    height: 96px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #6D6E76;
+
+}
+
+.alldiv__h2--text {
+    font-weight: 700;
+    font-size: 48px;
+    font-family: "Sen", sans-serif;
+    /* color: ; */
+}
+
+.allcards {
+    max-width: 1147px;
+    margin-left: 0;
+    margin-top: 64px;
+    margin-right: 135px;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+}
+
+.card {
+    display: flex;
+
+    img {
+        width: 490px;
+        height: 318px;
+    }
+}
+
+.card-text {
+    margin-left: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    p {
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 20px;
+        letter-spacing: 3px;
+        color: #592EA9;
+    }
+
+    h2 {
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 48px;
+        letter-spacing: -2px;
+        color: #232536;
+    }
+
+    span {
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 28px;
+        letter-spacing: 0px;
+        color: #6D6E76;
+    }
+}
+
+.buttons {
+    margin-top: 64px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+
+}
+
+.btn {
+    width: 100px;
+    height: 32px;
+    background-color: #FFFFFF;
+    border: none;
+
+}
+
+.btn1 {
+    color: #6D6E76;
+
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0;
+}
+
+.btn2 {
+    color: #232536;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 40px;
+    letter-spacing: -1px;
+
+}

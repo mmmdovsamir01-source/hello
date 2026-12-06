@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #867979;
+            color: #222;
+            font-size: 18px;
+            font-weight: normal;
+        }
+
+        h1, h2, h3 {
+            font-weight: bold;
+            color: #1e3a8a;
+        }
+
+        section {
+            margin: 20px;
+            padding: 15px;
+            border: 2px solid #bd2929;
+            border-radius: 10px;
+            background-color: rgb(238, 246, 152);
+        }
+
+        video {
+            width: 300px;
+            height: 200px;
+        }
+
+        audio {
+            width: 300px;
+           border: 1px double rgb(41, 221, 25);
+           background-color: #bd3529;
+           border-radius: 100%;
+
+        }
+
+        iframe {
+            width: 500px;
+            height: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>~~~~~MY BLOG~~~~~</h1>
+
+    <section>
+        <h3>My videos</h3>
+        <hr>
+        <video src="assets/10390350-uhd_3840_2160_30fps.mp4" controls autoplay loop preload="auto" poster="/images/gta.png"></video>
+        <video src="assets/ror.mp4" controls muted loop preload="auto" poster="/images/gta.png"></video>
+        <video src="assets/WhatsApp Video 2026-11-25 at 11.39.53.mp4" controls muted loop preload="auto" poster="/images/gta.png"></video>
+    </section>
+
+    <section>
+        <h3>My Podcast</h3>
+        <hr>
+        <audio controls src="assets/WhatsApp Ptt 2026-11-25 at 10.23.29.ogg"></audio>
+        <p>my first time using audio tag</p>
+    </section>
+
+    <section>
+        <h2>My friends channel</h2>
+        <hr>
+        <iframe src="https://www.youtube.com/embed/Ke-_V_XT5i4?si=ZdQjoveSHBCnpB6K"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <p>Programmers call it the Turkish I problem: Turkish has a dotted İ and a dotless ı, and code that follows Turkish rules turns TITLE into tıtle. How one letter has crashed programs, filled game menus with boxes and fooled GitHub's password reset.</p>
+    </section>
+</body>
+
+</html>

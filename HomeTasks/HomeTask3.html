@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="HomrTask3.css">
+
+    <style>
+        th {
+            background-color: #2c3e50;
+        }
+
+        #book1 {
+            background: #acc65e;
+        }
+
+        .book-name {
+            color: blueviolet;
+        }
+
+        .book-price {
+            color: chocolate;
+        }
+
+        .book2 td {
+            color: red !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--Bir kitab mağazası yaradın və məlumatları table daxilində göstərin. Cədvəldə 4 kitab olsun. Hər kitab üçün: Kitab şəkli, Kitab adı, Müəllif, Qiymət sütünları olsun. Table üçün background-color verin. th elementlərinə color və background-color verin. Kitab adlarına color verin. Qiymətlərə fərqli color verin. Kitab şəkilləri yerləşdirin. 4 kitabdan birinə class verin və background-color dəyişin. Bir kitaba id verin və color dəyişin. Bir elementə inline CSS tətbiq edin. External CSS yaradın. Internal CSS ilə external CSS-də verilmiş color və ya background-color dəyərini dəyişin.-  -->
+
+
+
+    <table style="background-color: antiquewhite;
+            width: 100%;
+            border: 1px solid black;
+            border-collapse: collapse;">
+        <thead>
+            <tr>
+                <th>Kitab şəkli</th>
+                <th>Kitab adı</th>
+                <th>Müəllif</th>
+                <th>Qiymət</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr id="book1">
+                <td><img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=150" alt=""></td>
+                <td class="book-name">Səfillər</td>
+                <td>Viktor Hüqo</td>
+                <td class="book-price">18.50 AZN</td>
+            </tr>
+            <tr class="book2">
+                <td><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=150" alt=""></td>
+                <td class="book-name">1984</td>
+                <td>Corc Ourell</td>
+                <td class="book-price">12.00 AZN</td>
+            </tr>
+            <tr>
+                <td><img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=150" alt=""></td>
+                <td class="book-name">Əli və Nino</td>
+                <td>Qurban Səid</td>
+                <td class="book-price">14.90 AZN</td>
+            </tr>
+            <tr>
+                <td><img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=150" alt=""></td>
+                <td class="book-name">Kimyagər</td>
+                <td>Paulo Koelyo</td>
+                <td class="book-price">11.50 AZN</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+</body>
+
+</html>

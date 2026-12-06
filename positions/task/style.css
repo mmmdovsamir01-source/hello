@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.subscribe {
+
+    /* height: 321px; */
+    position: relative;
+    top: 500px;
+
+}
+
+.subscribe-wrapper {
+    /* max-width: 1920px; */
+    background-color: #E2D9C8;
+    height: 320px;
+    position: relative;
+}
+
+.subscribe-img {
+    position: absolute;
+    width: 481px;
+    height: 321px;
+    top: 0;
+
+
+}
+
+.subscribe-img-left {
+    left: 0;
+}
+
+.subscribe-img-right {
+    right: 0;
+}
+
+.asd {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.subscribe-content {
+    width: 514px;
+    margin: 86px 201px;
+
+}
+
+.suscribe-form {
+    width: 550px;
+
+    display: flex;
+    flex-direction: row;
+}
+
+.subscribe-icon {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+
+}
+
+.subscribe-input-box {
+    position: relative;
+    left: 10px;
+    width: 364px;
+    height: 44px;
+    background-color: white;
+
+}
+
+
+.subscribe-input {
+    margin: 0 0 0 44px;
+    width: 330px;
+    height: 44px;
+    border: none;
+}
+
+.subscribe-btn {
+    background-color: black;
+    color: white;
+}

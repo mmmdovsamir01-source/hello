@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Table - Task
+        İmtahan cədvəlini hazırlayın.
+        <br>
+        Cədvəldə aşağıdakılar olmalıdır:
+        1) İmtahan cədvəli başlığı,
+        2) Qrup nömrəsi,
+        3) Fənlər,
+        4) Tarix,
+        5) Saat,
+        6) Auditoriya
+        <br>
+        Tələblər:
+        * Ümumi başlıq üçün colspan istifadə edin.
+        * Eyni qrupun məlumatlarını birləşdirmək üçün rowspan istifadə edin.
+        * Ən azı 3 qrup və 6 imtahan məlumatı əlavə edin.
+    </h2>
+
+
+    <table border="2">
+        <thead>
+            <th colspan="5">imtahan cedveli</th>
+
+        </thead>
+        <thead>
+            <tr>
+                <th>Qrup nömrəsi</th>
+                <th>Fənlər</th>
+                <th>Tarix</th>
+                <th>Saat</th>
+                <th>Auditoriya</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>AZ</td>
+                <td>10.12.2026</td>
+                <td>10:00</td>
+                <td rowspan="2">101</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>RU</td>
+                <td>10.12.2026</td>
+                <td>12:00</td>
+            </tr> <tr>
+                <td>3</td>
+                <td>ENG</td>
+                <td>9.12.2026</td>
+                <td>10:00</td>
+                <td>102</td>
+            </tr> <tr>
+                <td>4</td>
+                <td>FR</td>
+                <td>11.12.2026</td>
+                <td>11:00</td>
+                <td>105</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+</body>
+
+</html>

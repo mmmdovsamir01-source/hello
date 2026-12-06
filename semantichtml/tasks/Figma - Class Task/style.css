@@ -1,0 +1,467 @@
+ @font-face {
+     font-family: 'Roboto';
+     src: url('assets/font/Roboto/static/Roboto-Regular.ttf');
+     font-weight: 400;
+     font-style: normal;
+ }
+
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ .container {
+     max-width: 1200px;
+     width: 100%;
+     margin: 0 auto;
+     padding: 0 20px;
+
+
+ }
+
+ .logo {
+     margin-top: 21px;
+     margin-bottom: 97px;
+     width: 112px;
+
+ }
+
+
+
+ .hero-top {
+     display: flex;
+     justify-content: space-between;
+     align-items: flex-start;
+ }
+
+ .hero-meta {
+     display: flex;
+     flex-direction: row;
+     gap: 20px;
+
+     p {
+         font-size: 20px;
+     }
+ }
+
+ .hero-meta-item {
+     display: flex;
+     flex-direction: row;
+     font-family: 'Roboto';
+     align-items: baseline;
+     gap: 5px;
+
+
+ }
+
+ .hero-meta-icon {
+     display: flex;
+     width: 22px;
+
+ }
+
+ .hero-title {
+     font-family: 'Roboto Slab', serif;
+     font-size: 80px;
+     font-weight: 700;
+     line-height: 101%;
+     max-width: 628px;
+     margin-top: 29px;
+ }
+
+ .hero-subtitle {
+     font-family: 'Roboto', serif;
+     font-size: 20px;
+     font-weight: 400;
+     line-height: 150%;
+     max-width: 414px;
+ }
+
+ .hero-image {
+     width: 305px;
+     margin-top: 30px;
+ }
+
+ .hero-quote {
+     display: flex;
+     flex-direction: column;
+     font-family: 'Roboto Slab', serif;
+
+     max-width: 484px;
+     font-size: 25px;
+     font-weight: 400;
+     line-height: 130%;
+     color: #fff;
+     border: none;
+     background: #1E4681;
+     border-radius: 5px;
+     padding: 19px 27px 20px 26px;
+     margin: 87px auto 0;
+ }
+
+ .p1 {
+     display: block;
+     text-align: right;
+     font-style: "Roboto";
+     font-size: 20px;
+     margin-top: 20px;
+ }
+
+ /* section 2 */
+
+ .about {
+     margin-top: 173px;
+ }
+
+ .about-title {
+     font-family: 'Roboto Slab', serif;
+     font-size: 55px;
+     font-weight: 700;
+     line-height: 101%;
+     margin-bottom: 18px;
+ }
+
+ .about-top {
+     display: flex;
+     justify-content: space-between;
+     align-items: flex-end;
+     gap: 20px;
+
+ }
+
+ .about-text {
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     max-width: 662px;
+     font-family: 'Roboto', sans-serif;
+     font-size: 24px;
+     line-height: 150%;
+     gap: 30px;
+ }
+
+ .about-image {
+     width: 366px;
+ }
+
+ .about-bottom {
+     margin-top: 94px;
+     display: flex;
+     gap: 132px;
+ }
+
+ .about-bottom-image {
+     width: 232px;
+ }
+
+ .about-stats {
+     display: flex;
+     align-items: center;
+     gap: 95px;
+ }
+
+ .about-stat-title {
+     font-family: 'Roboto', sans-serif;
+     font-size: 25px;
+     font-weight: 700;
+     line-height: 130%;
+     margin-bottom: 10px;
+ }
+
+ .about-stat-item p {
+     font-family: 'Roboto', sans-serif;
+     font-size: 18px;
+     line-height: 130%;
+ }
+
+ /* section 3 */
+
+ .format {
+     margin-top: 162px;
+
+ }
+
+ .format-title {
+     font-weight: bold;
+     font-size: 55px;
+     max-width: 667px;
+     line-height: 101%;
+     margin-bottom: 89px;
+ }
+
+ .format-list {
+     display: flex;
+     gap: 122px;
+ }
+
+ .format-item {
+     min-width: 271px;
+ }
+
+ .format-item-title {
+     font-family: 'Roboto', sans-serif;
+     font-size: 25px;
+     font-weight: 700;
+     line-height: 130%;
+     color: #1E4681;
+     margin-bottom: 10px;
+ }
+
+ .format-item p {
+     font-family: 'Roboto', sans-serif;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 130%;
+ }
+
+
+ /* section 4 */
+
+ .learn {
+     margin-top: 179px;
+ }
+
+ .learn-title {
+
+     font-family: 'Roboto Slab', serif;
+     font-size: 55px;
+     font-weight: 700;
+     line-height: 101%;
+     margin-bottom: 21px;
+ }
+
+ .learn-list {
+     max-width: 679px;
+     padding-left: 25px;
+     font-family: 'Roboto', sans-serif;
+     font-size: 24px;
+     font-weight: 400;
+     line-height: 150%;
+ }
+
+ /* section 5 */
+
+ .program {
+     margin-top: 248px;
+ }
+
+ .program-title {
+     font-family: 'Roboto Slab', serif;
+     font-size: 55px;
+     font-weight: 700;
+     line-height: 101%;
+     margin-bottom: 95px;
+ }
+
+ .program-list {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 37px;
+ }
+
+ .program-card {
+     width: 399px;
+     background-color: #FFFFFF;
+     border-radius: 30px;
+     max-width: 350px;
+     box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.25);
+ }
+
+ .program-card-img {
+     width: 350px;
+
+ }
+
+ .program-card-title {
+     font-family: 'Roboto', sans-serif;
+     font-size: 30px;
+     font-weight: 700;
+     line-height: 130%;
+     margin-bottom: 32px;
+ }
+
+ .program-card-body {
+     padding: 11px 20px 23px;
+ }
+
+ .program-card-body p {
+     font-family: 'Roboto', sans-serif;
+     font-size: 25px;
+     font-weight: 400;
+     line-height: 130%;
+ }
+
+ /* section 6 */
+
+ .feedback {
+     background-color: #EFEFEF;
+     margin-top: 173px;
+     padding: 91px 0 111px;
+ }
+
+ .feedback-title {
+     font-family: 'Roboto Slab', serif;
+     font-size: 55px;
+     font-weight: 700;
+     line-height: 101%;
+     margin-bottom: 34px;
+ }
+
+ .feedback-card {
+     max-width: 791px;
+     background-color: #FFFFFF;
+     border-radius: 30px;
+     box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.25);
+     padding: 40px 46px 29px 45px;
+ }
+
+ .feedback-text {
+     font-family: 'Roboto', sans-serif;
+     font-size: 20px;
+     font-weight: 400;
+     line-height: 150%;
+ }
+
+ .feedback-author {
+     display: flex;
+     align-items: center;
+     gap: 30px;
+     margin-top: 25px;
+ }
+
+ .feedback-avatar {
+     width: 190px;
+    
+ }
+
+ .feedback-author-name {
+     font-family: 'Roboto Slab', serif;
+     font-size: 30px;
+     font-weight: 700;
+     line-height: 101%;
+     margin-bottom: 15px;
+ }
+
+ .feedback-social img {
+     width: 32px;
+     display: block;
+ }
+
+ /* section 7 */
+
+ .pricing {
+     background-color: #9DC9C8;
+     padding: 179px 0 185px;
+ }
+
+ .pricing-title {
+     font-family: 'Roboto Slab', serif;
+     font-size: 55px;
+     font-weight: 700;
+     line-height: 101%;
+     margin-bottom: 54px;
+ }
+
+ .pricing-label {
+     font-family: 'Roboto', sans-serif;
+     font-size: 25px;
+     font-weight: 400;
+     line-height: 101%;
+ }
+
+ .pricing-value {
+     font-family: 'Roboto', sans-serif;
+     font-size: 80px;
+     font-weight: 400;
+     line-height: 101%;
+     margin-bottom: 62px;
+ }
+
+ .pricing-details {
+     display: flex;
+     gap: 70px;
+ }
+
+ .pricing-item {
+     max-width: 294px;
+ }
+
+ .pricing-item-title {
+     font-family: 'Roboto', sans-serif;
+     font-size: 25px;
+     font-weight: 400;
+     line-height: 101%;
+     margin-bottom: 9px;
+ }
+
+ .pricing-item p {
+     font-family: 'Roboto', sans-serif;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 120%;
+ }
+
+ /* footer */
+
+ .footer {
+     background-color: #000000;
+     color: #FFFFFF;
+     padding: 50px 0 23px;
+ }
+
+ .footer-top {
+     display: flex;
+     justify-content: space-between;
+     align-items: flex-start;
+ }
+
+ .footer-logo {
+     width: 115px;
+     display: block;
+ }
+
+ .footer-socials {
+     display: flex;
+     gap: 18px;
+     margin-top: 30px;
+ }
+
+ .footer-socials img {
+     width: 33px;
+     display: block;
+ }
+
+ .footer-contacts {
+     display: flex;
+     flex-direction: column;
+     gap: 15px;
+ }
+
+ .footer-contact-item {
+     display: flex;
+     align-items: center;
+     gap: 22px;
+ }
+
+ .footer-contact-item img {
+     width: 27px;
+     flex-shrink: 0;
+ }
+
+ .footer-contact-item p {
+     font-family: 'Roboto', sans-serif;
+     font-size: 25px;
+     font-weight: 400;
+     line-height: 101%;
+     color: #FFFFFF;
+     text-decoration: none;
+ }
+
+ .footer-copy {
+     font-family: 'Roboto', sans-serif;
+     font-size: 18px;
+     font-weight: 400;
+     line-height: 101%;
+     margin-top: 146px;
+ }

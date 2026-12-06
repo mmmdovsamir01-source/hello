@@ -1,0 +1,280 @@
+/* all */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #b6b6b6; /* .container-də yazdığın rəng kodunu bura yaz */
+}
+/* navbar */
+.navbar {
+    border-bottom: 3px solid black;
+    border-bottom-color: #034377;
+    background-color: #CCCFD2;
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    align-items: center;
+
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 20px;
+    padding: 0 10px 0 10px;
+}
+
+.search-input {
+    border-color: #9c9ca0;
+    border-radius: 10px;
+}
+
+.btn-signin,
+.btn-login {
+    border: none;
+    color: #2B7BB9;
+    background:#CCCFD2;
+
+}
+
+.btn-login {
+    background-color: #9fcaeb;
+    border-radius: 10px;
+    width: 50px;
+
+}
+
+/* home */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    background-color: #b7b5b5;
+
+}
+
+.hero {
+    border: 1px solid #E2E8F0;
+    background-color: #9fcaeb;
+    border-radius: 25px;
+    width: 80%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.hero button {
+    background-color: #2B7BB9;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 80%;
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 260px;
+    padding: 20px;
+    gap: 10px;
+    background-color: #b3cce3;
+    border: 1px solid #E2E8F0;
+    border-radius: 15px;
+
+}
+
+.card-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 80%;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.card-text {
+    font-size: 14px;
+    color: #64748B;
+}
+
+/* about */
+
+/* about */
+.about-intro {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 80%;
+    padding: 25px;
+    background-color: #dde4f2;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+}
+
+.about-img {
+    width: 320px;
+    height: 220px;
+    border-radius: 15px;
+}
+
+.about-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.about-title {
+    font-size: 24px;
+}
+
+.about-text {
+    color: #475569;
+}
+
+.section-title {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.mission-cards,
+.team-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 80%;
+}
+
+.team-cards {
+    margin-bottom: 40px;
+}
+
+.mission-card,
+.team-card {
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    padding: 20px;
+    gap: 10px;
+    background-color: #c8e5fb;
+    border: 1px solid #E2E8F0;
+    border-radius: 15px;
+}
+
+.mission-title,
+.team-name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.team-role {
+    color: #034377;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.mission-text,
+.team-desc {
+    font-size: 14px;
+    color: #666769;
+}
+
+/* products */
+/* products */
+.all {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    background-color: #edeff5;
+}
+
+.header {
+    margin: 20px 30px;
+}
+
+.all-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 10px;
+    gap: 15px;
+}
+
+.one {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 400px;
+    border: 1px solid #EDF1F7;
+    border-radius: 10px;
+    padding: 10px;
+    gap: 10px;
+    background-color: #FFFFFF;
+    justify-content: space-between;
+}
+
+.one img {
+    width: 150px;
+    height: 150px;
+    align-self: center;
+    border-radius: 20px;
+}
+
+.one span {
+    color: #EA207E;
+}
+
+.prices {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.one span del {
+    color: #9497AD;
+}
+
+.one mark {
+    width: 120px;
+}
+
+.one button {
+    color: #EA208E;
+    background-color: #FEF1F7;
+    border: none;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 900;
+}

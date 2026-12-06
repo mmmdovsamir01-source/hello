@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qədim Ocaq Restoranı</title>
+    <link rel="stylesheet" href="Input-Hometask.css">
+</head>
+
+<body>
+
+    <div id="header-box" class="section-box">
+        <img id="logo-img" src="images/photo-1555396273-367ea4eb4db5.jpg" alt="Qədim Ocaq Restoranı loqosu">
+        <h1 id="restaurant-title">Qədim Ocaq Restoranı</h1>
+        <p class="intro-text">Milli mətbəximizin ən ləziz təamları, təbii inqrediyentlər və səmimi ailəvi mühitlə xidmətinizdəyik.</p>
+    </div>
+
+    <div id="main-dishes" class="section-box">
+        <h2 class="section-title">Əsas Yeməklər</h2>
+        <hr class="divider">
+
+        <div class="food-card">
+            <img class="food-img" src="images/photo-1544025162-d76694265947.jpg" alt="Manqal Quzu Kababı">
+            <h3 class="food-name">Manqal Quzu Kababı</h3>
+            <p class="food-desc">Tərkibi: Təzə quzu əti, sumax, qırmızı soğan, lavaş və közlənmiş tərəvəzlər.</p>
+            <span class="food-price">4.00 AZN</span>
+        </div>
+
+        <div class="food-card">
+            <img class="food-img" src="images/plov.jpg" alt="Şah Plov">
+            <h3 class="food-name">Şah Plov</h3>
+            <p class="food-desc">Tərkibi: Uzun düyü, şabalıd, ərik qurusu, kişmiş, mal əti və xırtıldayan qazmaq.</p>
+            <span class="food-price">16.50 AZN</span>
+        </div>
+
+        <div class="food-card">
+            <img class="food-img" src="images/kend colpas;.jpg" alt="Kənd Çolpası Sacı">
+            <h3 class="food-name">Kənd Çolpası Sacı</h3>
+            <p class="food-desc">Tərkibi: Kənd çolpası, kartof, badımcan, bibər, göbələk və kərə yağı.</p>
+            <span class="food-price">18.00 AZN</span>
+        </div>
+    </div>
+
+    <div id="drinks-desserts" class="section-box">
+        <h2 class="section-title">İçkilər və Desertlər</h2>
+        <hr class="divider">
+
+        <div class="food-card">
+            <img class="food-img" src="images/evsayag;.jpg" alt="Evsayağı Nanəli Limonad">
+            <h3 class="food-name">Evsayağı Nanəli Limonad</h3>
+            <p class="food-desc">Tərkibi: Təzə sıxılmış limon suyu, yaşıl nanə yarpaqları, buz və qazlı su.</p>
+            <span class="food-price">4.50 AZN</span>
+        </div>
+
+        <div class="food-card">
+            <img class="food-img" src="images/desti.jpg" alt="Kəklikotulu Çay Dəsti">
+            <h3 class="food-name">Kəklikotulu Çay Dəsti</h3>
+            <p class="food-desc">Tərkibi: Lənkəran çayı, dağ kəklikotusu, qoz mürəbbəsi və paxlava.</p>
+            <span class="food-price">8.00 AZN</span>
+        </div>
+    </div>
+
+    <div id="hours-section" class="section-box">
+        <h2 class="section-title">İş Saatları</h2>
+        <hr class="divider">
+        <div>
+            <table id="hours-table">
+                <tr>
+                    <th class="table-head">Həftənin Günləri</th>
+                    <th class="table-head">Açılış Saatı</th>
+                    <th class="table-head">Bağlanış Saatı</th>
+                </tr>
+                <tr>
+                    <td class="table-cell">Bazar ertəsi – Cümə</td>
+                    <td class="table-cell">09:00</td>
+                    <td class="table-cell">23:00</td>
+                </tr>
+                <tr>
+                    <td class="table-cell">Şənbə – Bazar</td>
+                    <td class="table-cell">10:00</td>
+                    <td class="table-cell">01:00</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div id="order-section" class="section-box">
+        <h2 class="section-title">Masa Sifarişi</h2>
+        <hr class="divider">
+        <div>
+            <form id="order-form" action="">
+                <label class="form-label" for="setName">Müştərinin adı:</label>
+                <input class="form-input" id="setName" type="text" placeholder="Adınızı daxil edin..." required>
+
+                <label class="form-label" for="setNumber">Masa nömrəsi:</label>
+                <input class="form-input" id="setNumber" type="number" placeholder="Məsələn: 5" required>
+
+                <button id="submit-btn" type="submit">Sifariş et</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>

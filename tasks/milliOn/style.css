@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #F8F9FA;
+    font-family: sans-serif;
+
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    align-items: flex-end;
+    background-color: #ffffff;
+    border-top: 1px solid #efefef;
+    padding: 35px 70px;
+}
+
+.footer-logo {
+    width: 130px;
+}
+
+.download-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.store-btn,
+.store-icon {
+    background-color: #1a1a1a;
+    border: none;
+    border-radius: 8px;
+    padding: 2px 3px;
+    cursor: pointer;
+
+
+}
+
+.footer-link {
+    font-size: 13px;
+    color: #374151;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.store-buttons,
+.footer-links {
+    display: flex;
+    gap: 10px;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 20px;
+
+}
+
+.social-buttons,
+.footer-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-btn {
+    width: 38px;
+    height: 38px;
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hotline-btn {
+    width: auto;
+    padding: 0 10px;
+}
+
+.payment-logo {
+    height: 16px;
+
+}
+
+.hotline-text{
+    font-size: 12px;
+    color: #0c0d0f;
+}
+
+.copyright-text {
+    font-size: 12px;
+    color: #4b5563;
+}
+
+.company-name {
+    text-decoration: underline;
+}
